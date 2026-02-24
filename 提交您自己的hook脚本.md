@@ -24,7 +24,7 @@ scripts.json、您的hook脚本
 
 此时就已经创建好了，查看插件：
 
-<img width="763" height="901" alt="image" src="https://github.com/user-attachments/assets/bcb8e7e3-e5fa-410d-9e48-9d4547121325" />
+<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/bcb8e7e3-e5fa-410d-9e48-9d4547121325" />
 
 ## PR
 
