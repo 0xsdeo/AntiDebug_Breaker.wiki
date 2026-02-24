@@ -10,7 +10,7 @@ scripts.json、您的hook脚本
 
 2. 修改scripts.json
 
-<img width="1529" height="903" alt="image" src="https://github.com/user-attachments/assets/ecae346e-819c-4d57-84ba-5e1ea794ea21" />
+<img width="1000" height="903" alt="image" src="https://github.com/user-attachments/assets/ecae346e-819c-4d57-84ba-5e1ea794ea21" />
 
 键值说明：
 
@@ -20,7 +20,7 @@ scripts.json、您的hook脚本
 * category：目前固定为antidebug
 
 例如：
-<img width="1772" height="545" alt="image" src="https://github.com/user-attachments/assets/b5aa27bb-d1a7-4dda-b908-a55f159190ed" />
+<img width="1000" height="545" alt="image" src="https://github.com/user-attachments/assets/b5aa27bb-d1a7-4dda-b908-a55f159190ed" />
 
 此时就已经创建好了，查看插件：
 
