@@ -20,7 +20,7 @@ scripts.json、您的hook脚本
 * category：目前固定为antidebug
 
 例如：
-<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/b5aa27bb-d1a7-4dda-b908-a55f159190ed" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/b5aa27bb-d1a7-4dda-b908-a55f159190ed" />
 
 此时就已经创建好了，查看插件：
 
